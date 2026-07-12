@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+/* ============================================
+   WoodCraft CRM — "Artisan Precision" Design System
+   Extracted from Google Stitch project
+   ============================================ */
+
+@theme {
+  /* — Color Palette (Material Design 3 tonal) — */
+  --color-primary: #271310;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #3e2723;
+  --color-on-primary-container: #ae8d87;
+  --color-primary-fixed: #ffdad4;
+  --color-primary-fixed-dim: #e3beb8;
+
+  --color-secondary: #625f4d;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #e6e0c9;
+  --color-on-secondary-container: #676351;
+  --color-secondary-fixed: #e9e2cc;
+  --color-secondary-fixed-dim: #ccc6b1;
+
+  --color-tertiary: #735c00;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #cba72f;
+  --color-on-tertiary-container: #4e3d00;
+  --color-tertiary-fixed: #ffe088;
+  --color-tertiary-fixed-dim: #e9c349;
+
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  --color-surface: #fff8f6;
+  --color-on-surface: #2e150b;
+  --color-on-surface-variant: #504442;
+  --color-surface-container: #ffe9e3;
+  --color-surface-container-low: #fff1ec;
+  --color-surface-container-high: #ffe2d9;
+  --color-surface-container-highest: #ffdbcf;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-dim: #ffd0bf;
+  --color-surface-bright: #fff8f6;
+  --color-surface-variant: #ffdbcf;
+
+  --color-outline: #827472;
+  --color-outline-variant: #d3c3c0;
+  --color-inverse-surface: #46291e;
+  --color-inverse-on-surface: #ffede7;
+  --color-inverse-primary: #e3beb8;
+  --color-surface-tint: #745853;
+  --color-background: #fff8f6;
+  --color-on-background: #2e150b;
+
+  --color-success: #2e7d32;
+  --color-on-success: #ffffff;
+  --color-gold: #d4af37;
+
+  /* — Typography — */
+  --font-headline: 'Hanken Grotesk', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-label: 'Hanken Grotesk', sans-serif;
+
+  /* — Spacing — */
+  --spacing-unit: 8px;
+  --spacing-gutter: 24px;
+  --spacing-stack-sm: 12px;
+  --spacing-stack-md: 24px;
+  --spacing-stack-lg: 48px;
+
+  /* — Border Radius — */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* — Shadows (Earthy tint) — */
+  --shadow-soft: 0px 4px 12px rgba(62, 39, 35, 0.08);
+  --shadow-deep: 0px 12px 32px rgba(62, 39, 35, 0.12);
+}
+
+/* ============================================
+   Base Styles
+   ============================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-headline);
+  letter-spacing: 0.01em;
+}
+
+/* ============================================
+   Material Symbols Configuration
+   ============================================ */
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+}
+
+/* ============================================
+   Custom Utility Classes
+   ============================================ */
+
+.deep-wood-btn {
+  background-color: var(--color-primary-container);
+  color: #fff8e1;
+  box-shadow: 0 4px 0 var(--color-primary);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.deep-wood-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--color-primary);
+}
+
+.approval-card-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #fff8f6 100%);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-outline-variant);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-outline);
+}
+
+/* Animation Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.4s ease-out forwards;
+}
